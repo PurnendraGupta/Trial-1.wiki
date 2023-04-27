@@ -19,3 +19,17 @@ _This is in italics._
 
 - Level 1
   * Level 2
+
+1. List 1
+2. List 2
+
+> I am learning Github
+
+Black Mirror
+***
+
+| heading1 | heading2 | heading3 |
+| --- | --- | --- |
+|col1|col2|col2|
+
+
