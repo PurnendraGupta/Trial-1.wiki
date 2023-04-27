@@ -8,4 +8,14 @@
 
 ![Doughnut](2untitled.png)
 
-![](2untitled.png)
+**This is bold.**
+
+_This is in italics._
+
+`This is a code block.`
+
+* This is level 1
+  * This is level 2
+
+- Level 1
+  * Level 2
